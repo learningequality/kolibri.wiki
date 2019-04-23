@@ -135,5 +135,6 @@ Format as a report with illustrations/graphs (when available and approved).
 * Good research and exploration skills
 
 
-Contact: radina@learningequality.org, ivan@learningequality.org
 ![Kolibri use cases: rural schools, orphanages, refugee camps...](https://learningequality.org/static/img/kickstarter/about/kolibri-use-cases.png)
+
+Contact: radina@learningequality.org, ivan@learningequality.org
