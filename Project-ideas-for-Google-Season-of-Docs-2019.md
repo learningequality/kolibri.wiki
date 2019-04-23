@@ -11,7 +11,7 @@ Ideas we invite tech writers to work with us on:
 
 [- Kolibri Content Workflows](#kolibri-content-workflows)
 
-[- Kolibri Hardware Grant Program](#kolibri-hardware-grant-program)
+[- Kolibri Hardware Grant Program user stories](#kolibri-hardware-grant-program)
 
 
 ***
