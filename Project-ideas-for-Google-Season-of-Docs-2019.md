@@ -9,9 +9,11 @@ Contact: radina@learningequality.org, ivan@learningequality.org
 
 Ideas we invite tech writers to work on us with:
 
-1. Kolibri hardware and installation tutorials
-2. Kolibri Content Workflows
-3. Kolibri Hardware Grant Program
+[- Kolibri hardware and installation tutorials](#kolibri-hardware-and-installation-tutorials)
+
+[- Kolibri Content Workflows](#kolibri-content-workflows)
+
+[- Kolibri Hardware Grant Program](#kolibri-hardware-grant-program)
 
 
 ***
