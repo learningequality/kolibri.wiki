@@ -5,7 +5,7 @@ We are eager to welcome tech writing collaborators through the **Google Season o
 
 ![Google Season of Docs 2019](https://developers.google.com/season-of-docs/images/logo/SeasonofDocs_Logo_SecondaryGrey_300ppi.png)
 
-Ideas we invite tech writers to work on us with:
+Ideas we invite tech writers to work with us on:
 
 [- Kolibri hardware and installation tutorials](#kolibri-hardware-and-installation-tutorials)
 
@@ -82,7 +82,7 @@ We want  to have tutorials that talk about the Kolibri platform as an end-to-end
 
 Video tutorials should be in easily digestible chunks, or with provided navigable chapters, and link to existing docs (Studio, Kolibri, Toolkit).
 
-Voice over is not a requirement, but nice to have. Alternatively, videos should be accompanied with timed captions in text format, that we can translate into same languages as Kolibri UI.
+Voice over is not a requirement, but nice to have. Alternatively, videos should be accompanied by timed captions in text format, that we can translate into the same languages as Kolibri UI.
 
 This end-to-end tutorial approach is meant to guide the users into specific journeys we want them to take to benefit fully from the Kolibri ecosystem (using existing channels, adapting existing content to their users needs, and uploading their own content). Happy, informed users also means less support and hand-holding from the LE support team.
 
@@ -97,6 +97,7 @@ This end-to-end tutorial approach is meant to guide the users into specific jour
 * Ability to read, write, and organize technical documentation and user stories
 * Talent in showing ideas through diagrams, illustrations, workflows steps, concept maps
 * Experience with video and screen capture recording and video editing
+
 Nice to have:
 * Good voice over ability is a plus, but not essential 
 
