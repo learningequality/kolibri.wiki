@@ -126,7 +126,7 @@ Format as a report with illustrations/graphs (when available and approved).
 [Example report](https://drive.google.com/drive/folders/0BziX9-4A2RIIaThMeFRiS21RWDg) from 60 Million Girls about their project in Sierra Leone.
 
 ## Mentors
-[Radina Matic](https://github.com/radinamatic), [Laura Danforth](https://www.linkedin.com/in/laura-danforth/)
+[Richard Tibbles](https://github.com/rtibbles), [Laura Danforth](https://www.linkedin.com/in/laura-danforth/)
 
 ## Skills
 * Fluent written and verbal communication skills in English
