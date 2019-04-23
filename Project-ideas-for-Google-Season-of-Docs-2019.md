@@ -84,7 +84,7 @@ Video tutorials should be in easily digestible chunks, or with provided navigabl
 
 Voice over is not a requirement, but nice to have. Alternatively, videos should be accompanied by timed captions in text format, that we can translate into the same languages as Kolibri UI.
 
-This end-to-end tutorial approach is meant to guide the users into specific journeys we want them to take to benefit fully from the Kolibri ecosystem (using existing channels, adapting existing content to their users needs, and uploading their own content). Happy, informed users also means less support and hand-holding from the LE support team.
+This end-to-end tutorial approach is meant to guide the users into specific journeys we want them to take to benefit fully from the Kolibri ecosystem (using existing channels, adapting existing content to their users needs, and uploading their own content). Happy, informed users also mean less support and hand-holding by the LE support team.
 
 ## Resources
 [Draft video tutorials about content workflows](http://35.196.115.213/learn/#/topics/t/a692de7c7fb65b30a0774e6abea512ab)
@@ -95,8 +95,8 @@ This end-to-end tutorial approach is meant to guide the users into specific jour
 ## Skills
 * Fluent written and verbal communication skills in English
 * Ability to read, write, and organize technical documentation and user stories
-* Talent in showing ideas through diagrams, illustrations, workflows steps, concept maps
-* Experience with video and screen capture recording and video editing
+* Capability to present ideas through diagrams, illustrations, workflow steps, concept maps
+* Experience with screen capture, video recording and editing
 
 Nice to have:
 * Good voice over ability is a plus, but not essential 
@@ -104,7 +104,7 @@ Nice to have:
 ***
 
 
-# Kolibri Hardware Grant Program
+# Kolibri Hardware Grant Program Stories
 _Produce detailed use case stories of the organizations participating in KHGP._
 
 ## Background
