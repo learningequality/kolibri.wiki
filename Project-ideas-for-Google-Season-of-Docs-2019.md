@@ -1,19 +1,17 @@
 
 ![Learning Equality logo](https://avatars0.githubusercontent.com/u/3926525?s=200&v=4) Learning Equality is committed to enabling every person in the world to achieve a quality basic education, through supporting the creation and distribution of open educational resources, and facilitating their use inside and outside of classrooms around the world. Through this work, we aim to build a new, open, and fundamentally human-centered educational model, in order to promote human flourishing.
 
-We are eager to welcome tech writing collaborators through the **Google Season of Docs** program to help us with our documentation needs!
+We are eager to welcome tech writing collaborators through the **Google Season of Docs** program to help us with our documentation needs! ![Google Season of Docs 2019](https://developers.google.com/season-of-docs/images/logo/SeasonofDocs_Logo_SecondaryGrey_300ppi.png)
 
-![Google Season of Docs 2019](https://developers.google.com/season-of-docs/images/logo/SeasonofDocs_Logo_SecondaryGrey_300ppi.png)
-
-Ideas we invite tech writers to work with us on:
+### Ideas we invite tech writers to work with us on:
 
 [- Kolibri hardware and installation tutorials](#kolibri-hardware-and-installation-tutorials)
 
 [- Kolibri Content Workflows](#kolibri-content-workflows)
 
 [- Kolibri Hardware Grant Program user stories](#kolibri-hardware-grant-program)
-
-
+***
+If you are interested to know more about these project ideas, Kolibri or Learning Equality, send an email to radina@learningequality.org, and we'll reply with the invite to the #season-of-docs channel we set up in our team Slack workspace!
 ***
 
 # Kolibri hardware and installation tutorials
