@@ -122,7 +122,7 @@ Select 5-10 grantees (the most representative and edge cases) and elaborate stor
 
 Format as a report with illustrations/graphs (when available and approved).
 
-[Example report](https://drive.google.com/drive/folders/0BziX9-4A2RIIaThMeFRiS21RWDg) from 60 Million Girls about their project in Sierra Leone.
+[Example report](https://worldpossible.org/impact-reports) from 60 Million Girls about their project in Sierra Leone.
 
 ## Mentors
 [Richard Tibbles](https://github.com/rtibbles), [Laura Danforth](https://www.linkedin.com/in/laura-danforth/)
