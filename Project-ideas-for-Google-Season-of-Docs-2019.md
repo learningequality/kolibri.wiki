@@ -9,7 +9,7 @@ We are eager to welcome tech writing collaborators through the **Google Season o
 
 [- Kolibri Content Workflows](#kolibri-content-workflows)
 
-[- Kolibri Hardware Grant Program user stories](#kolibri-hardware-grant-program)
+
 ***
 If you are interested to know more about these project ideas, Kolibri or Learning Equality, send an email to radina@learningequality.org, and we'll reply with the invite to the #season-of-docs channel we set up in our team Slack workspace!
 ***
@@ -98,40 +98,6 @@ This end-to-end tutorial approach is meant to guide the users into specific jour
 
 Nice to have:
 * Good voice over ability is a plus, but not essential 
-
-***
-
-
-# Kolibri Hardware Grant Program Stories
-_Produce detailed use case stories of the organizations participating in KHGP._
-
-## Background
-Supported by funding from Google.org, the [Kolibri Hardware Grants Program](https://learningequality.org/hardware_grant/) provides organizations with a grant for the purchase of necessary hardware to implement Kolibri in formal schools, educational facilities, and non-formal learning settings to reach both school-aged and adult learners. Our goal is to learn more about the many ways that Kolibri can be used to bring education to learners around the world who need it most. Grantees receive personalized support to test and pilot Kolibri in their programs in addition to the hardware, which may also be used for other programming needs.
-
-## Needs
-We currently have 2 interns that started documenting the use case stories for KHGP, and the technical writer assigned to this project will continue and build up on their work.  
- 
-Select 5-10 grantees (the most representative and edge cases) and elaborate stories that cover:
-
-* context (region, educational settings, challenges...)
-* grantee org (background, structure...)
-* chosen hardware model
-* project timeline
-* challenges encountered & adopted solutions/workarounds
-* (preliminary) results and impact
-
-Format as a report with illustrations/graphs (when available and approved).
-
-[Example report](https://worldpossible.org/impact-reports) from 60 Million Girls about their project in Sierra Leone.
-
-## Mentors
-[Richard Tibbles](https://github.com/rtibbles), [Laura Danforth](https://www.linkedin.com/in/laura-danforth/)
-
-## Skills
-* Fluent written and verbal communication skills in English
-* Communication and interpersonal skills necessary to establish and maintaining contact with organizations participating in the KHGP project
-* Ability to read, write, and organize technical documentation and user stories
-* Good research and exploration skills
 
 
 ![Kolibri use cases: rural schools, orphanages, refugee camps...](https://learningequality.org/static/img/kickstarter/about/kolibri-use-cases.png)
