@@ -7,7 +7,7 @@ We are eager to welcome tech writing collaborators through the **Google Season o
 
 [- Kolibri hardware and installation tutorials](#kolibri-hardware-and-installation-tutorials)
 
-[- Kolibri Content Workflows](#kolibri-content-workflows)
+[- Kolibri Content Workflows](#kolibri-content-workflows) (potential long-running project)
 
 
 ***
@@ -60,6 +60,8 @@ Nice to have:
 # Kolibri Content Workflows
 
 _The goal is to produce a detailed explanation of the content workflow in Kolibri ecosystem. The result should be a comprehensive guide for "typical" users that includes step by step instructions for uploading content, curating/remixing channels on Studio, and importing and using the content in Kolibri._
+
+Given the technical requirements of this tutorial, it is eligible to be a [long-running project](https://developers.google.com/season-of-docs/docs/glossary#long-running-project).
 
 ## Background
 
