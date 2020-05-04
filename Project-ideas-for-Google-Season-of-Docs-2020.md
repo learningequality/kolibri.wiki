@@ -24,14 +24,14 @@ _Improve sustainability of documentation workflows and the consistency of style_
 
 ## Background
 
-The goal is to refactor and build on the initial draft of the [LE Documentation Style Guide](https://docs.google.com/document/d/1p3sC9AbpqkGVl8XTJLXE_NKFCFLo2G577PNMh-j047E/edit?usp=sharing), started during the GSoD 2019. The Style Guide was started to establish conventions for producing both the ReadTheDocs user guides for [Kolibri](https://kolibri.readthedocs.io/) and [Studio](https://kolibri-studio.readthedocs.io/), as well as the Google documents shared externally with users and partners or used internally within the organization. The Style Guide should include guidelines for how to use the inclusive language and produce accessible documentation for users with diverse needs. Once the style guide is ready, the writer will proceed to refactor a subset of current documents.
+The goal is to refactor and build on the initial draft of the [Learning Equality Documentation Style Guide](https://docs.google.com/document/d/1p3sC9AbpqkGVl8XTJLXE_NKFCFLo2G577PNMh-j047E/edit?usp=sharing), started during the GSoD 2019. The Style Guide was started to establish conventions for producing both the ReadTheDocs user guides for [Kolibri](https://kolibri.readthedocs.io/) and [Studio](https://kolibri-studio.readthedocs.io/), as well as the Google documents shared externally with users and partners or used internally within the organization. The Style Guide should include guidelines for how to use the inclusive language and produce accessible documentation for users with diverse needs. Once the style guide is ready, the writer will proceed to refactor a subset of current documents.
 
 ## Needs
 
-1. Audit the existing RTD documentation and a subset of Google docs (provided by the LE team), flag style inconsistencies, and propose changes.
+1. Audit the existing RTD documentation and a subset of Google docs (provided by the Learning Equality team), flag style inconsistencies, and propose changes.
 1. Expand and finish the existing style guide.
 1. Produce template proposals for main types of documents.
-1. Refactor a selection of currently most used documents in the Kolibri ecosystem (list to be provided by LE team).
+1. Refactor a selection of currently most used documents in the Kolibri ecosystem (list to be provided by the Learning Equality team).
 1. Identify gaps and propose recommended workflows in documentation production (template usage and management, graphical assets use, storage and management, etc.)  
 
 ## Mentors
