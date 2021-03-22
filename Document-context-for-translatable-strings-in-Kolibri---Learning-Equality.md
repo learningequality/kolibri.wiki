@@ -1,0 +1,1 @@
+Document context for translatable strings in Kolibri - Learning Equality
