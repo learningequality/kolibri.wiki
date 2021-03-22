@@ -1,4 +1,5 @@
-Document context for translatable strings in Kolibri - Learning Equality
+**Work in Progress**
+Document context for translatable strings in Kolibri - GSoD with Learning Equality
 
 # About Learning Equality
 In this section, tell us about your organization or project in a few short paragraphs. What problem does your project solve? Who are your users and contributors? How long has your organization or project been in existence? Give some context to help us understand why funding your proposal would create a positive impact in open source and the world.
