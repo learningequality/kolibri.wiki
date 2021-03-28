@@ -32,14 +32,14 @@ Currently, all the **new strings** that are introduced in Kolibri go through the
 The easiest way to envision the writing needed for this project is to think how you would _describe and explain the function of an UI element (or a message) presented to the user, **while adding some complementary information for the translators**_.
 
 | String | Context | Screenshot |
-| --- | --- | --- |
-| `New` | Refers to CHANNEL; label that indicates that a channel was recently updated, imported, or unlocked. | --- |
-| `Visible to learners` | Column header for table that contains lessons data. Column cells will include a toggle switch the user can use to set the visibility status of a lesson. | --- |
-| Clear completed | Button on the task manager page. When pressed it will clear all the completed tasks from the list. | --- |
-| Name | This should be just translated as 'Name', not 'Network name'. | --- |
-| Choose another source | Button that opens the modal to choose source for content import workflow from Studio or an attached local drive. |
-| Transcript caption text cue | This string is used to describe the container where the caption appears to help those who use the screen readers assistive technology. You could also translate it as "Text of the current caption” | --- |
-| Class assignments | Page/tab title displayed for the Learn page when the learner is enrolled in a class. This is where the learners can see the list of lessons and quizzes coaches have opened and made available for them. | --- |
+| ---- | ---- | - |
+| `New` | Refers to CHANNEL; label that indicates that a channel was recently updated, imported, or unlocked. | - |
+| `Visible to learners` | Column header for table that contains lessons data. Column cells will include a toggle switch the user can use to set the visibility status of a lesson. | - |
+| `Clear completed` | Button on the task manager page. When pressed it will clear all the completed tasks from the list. | - |
+| `Name` | This should be just translated as 'Name', not 'Network name'. | - |
+| `Choose another source` | Button that opens the modal to choose source for content import workflow from Studio or an attached local drive. | - |
+| `Transcript caption text cue` | This string is used to describe the container where the caption appears to help those who use the screen readers assistive technology. You could also translate it as "Text of the current caption” | - |
+| `Class assignments` | Page/tab title displayed for the Learn page when the learner is enrolled in a class. This is where the learners can see the list of lessons and quizzes coaches have opened and made available for them. | ![Screenshot from Crowdin for 'Class assignements' string](https://storage.googleapis.com/le-archives/class-assignments-thumb.png) [full size image](https://storage.googleapis.com/le-archives/class-assignments.png) |
 
 ### Screenshots
 
