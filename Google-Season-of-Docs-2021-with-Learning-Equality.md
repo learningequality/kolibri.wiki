@@ -1,3 +1,13 @@
+
+# Update May 15, 2021 - Submission for GSoD 2021 is closed
+We are not accepting applications for this year Google Season of Docs any more, but we would like to invite you to sign up for periodic email updates from Learning Equality to stay informed about:
+
+* Updates from GSoD writing projects.
+* The ongoing impact of the broader Kolibri Product Ecosystem.
+* Other opportunities to get involved with Learning Equality.
+
+You can sign-up here: [le.fyi/newsletter](le.fyi/newsletter).
+
 ![Learning Equality logo](https://avatars0.githubusercontent.com/u/3926525?s=200&v=4)  
 [Learning Equality](https://learningequality.org/) (LE) is a non-profit organization based in the United States that creates and supports tools to enable equitable access to high-quality educational opportunities, with an emphasis on supporting effective education technology interventions in low-connectivity contexts. Learning Equality’s work emerged out of the recognition that the same global populations that have the least access to quality education also have the least access to the growing wealth of learning resources available online.
 
